@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">Shop Easy (AI assisted MVVM project)</string>
+
+    <string name="home_title">Home</string>
+    <string name="category_title">Categories</string>
+    <string name="cart_title">My Cart</string>
+    <string name="wishlist_title">Wishlist</string>
+    <string name="profile_title">Profile</string>
+
+    <string name="home_description">
+        Discover products and exclusive offers.
+    </string>
+
+    <string name="category_description">
+        Explore products by category.
+    </string>
+
+    <string name="cart_description">
+        Your shopping cart will appear here.
+    </string>
+
+    <string name="wishlist_description">
+        Your favorite products will appear here.
+    </string>
+
+    <string name="profile_description">
+        Manage your account and preferences.
+    </string>
+</resources>

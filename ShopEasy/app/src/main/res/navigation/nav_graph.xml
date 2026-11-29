@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.example.shopeasy.ui.home.HomeFragment"
+        android:label="@string/home_title" />
+
+    <fragment
+        android:id="@+id/categoryFragment"
+        android:name="com.example.shopeasy.ui.category.CategoryFragment"
+        android:label="@string/category_title" />
+
+    <fragment
+        android:id="@+id/cartFragment"
+        android:name="com.example.shopeasy.ui.cart.CartFragment"
+        android:label="@string/cart_title" />
+
+    <fragment
+        android:id="@+id/wishlistFragment"
+        android:name="com.example.shopeasy.ui.wishlist.WishlistFragment"
+        android:label="@string/wishlist_title" />
+
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.example.shopeasy.ui.profile.ProfileFragment"
+        android:label="@string/profile_title" />
+
+</navigation>
